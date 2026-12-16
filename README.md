@@ -1,20 +1,25 @@
 # Kevin Marinho da Silva
 
-Ich entwickle Webanwendungen mit **TypeScript, React und Next.js**. Bei meinem eigenen Projekt Campus Performance habe ich mit KI-Unterstützung eine Lernplattform von der Idee bis zur Veröffentlichung umgesetzt. Für das Backend nutze ich **Supabase mit PostgreSQL, Auth, Row Level Security und Storage**.
+Ich entwickle mit KI-Unterstützung Webanwendungen in **TypeScript, React und Next.js**. Mein größtes Projekt ist [Campus Performance](https://www.campus-performance.com/), eine Lernplattform, die ich von der Idee bis zur Veröffentlichung umgesetzt habe.
 
 ## Campus Performance
 
-Studierende können Unterlagen nach Modulen ordnen, Lerneinheiten planen und den eigenen Fortschritt verfolgen. Eine technische Herausforderung dabei ist die Synchronisierung. Was passiert, wenn zwei Geräte denselben Lernplan bearbeiten? Eine Versionsprüfung in PostgreSQL schützt neuere Änderungen vor dem Überschreiben.
+Vor einer Klausur möchte ich wissen, welche Kapitel noch offen sind, wo die passenden Unterlagen liegen und wie viel Zeit ich schon investiert habe. Campus Performance verbindet dafür Lernplanung, Materialien, Karteikarten und einen Lerntimer.
 
-[Projekt, Screenshots und Architektur](https://github.com/Kmds665/campus-performance-showcase#readme) · [Zur Anwendung](https://www.campus-performance.com/) · [Lernziele mit React und Supabase](https://github.com/Kmds665/campus-performance-showcase/blob/main/LERNZIELE.md)
+Für das Backend nutze ich **Supabase mit PostgreSQL, Auth, Row Level Security und Storage**. Ein Beispiel für das Zusammenspiel der Komponenten ist die Synchronisierung. Wenn Laptop und Tablet denselben Lernplan bearbeiten, prüft die Datenbank beim Speichern die erwartete Version. So erkennt die App veraltete Änderungen, bevor sie einen neueren Stand überschreiben.
+
+[Projekt, Screenshots und Architektur](https://github.com/Kmds665/campus-performance-showcase#readme) · [Zur Anwendung](https://www.campus-performance.com/)
+
+## KI und Entwicklung
+
+Ich nutze Claude Code und Codex täglich. Ein Beispiel aus Campus Performance zeigt, wie sich eine Anforderung überprüfen lässt. Sobald die Suche eine ausgewählte Datei ausblendet, bleibt die Markierung erhalten. Die Aktion „Favorisieren“ betrifft nur die sichtbaren ausgewählten Dateien.
+
+Der Produktcode ist privat. Für das öffentliche Showcase hat Codex eigenständige Beispiele und Tests erstellt. Sie zeigen ausgewählte technische Fragen aus dem Projekt.
+
+- [Lernziele mit React und Supabase](https://github.com/Kmds665/campus-performance-showcase/blob/main/LERNZIELE.md) – Wie bleiben die Daten zweier Konten getrennt?
+- [Timer und Tests](https://github.com/Kmds665/campus-performance-showcase/blob/main/timer.test.ts) – Wie bleibt die Restzeit korrekt, wenn der Browser eine Aktualisierung verzögert?
 
 ## Weitere Projekte
 
-- [Personal OS Dashboard](https://github.com/Kmds665/personal-os-dashboard) verbindet Tagesplanung, Aufgaben und verknüpfte Markdown-Notizen. Die öffentliche Demo verwendet fiktive Daten.
-- [Floating Island](https://github.com/Kmds665/floating-island) zeigt eine kompakte Musiksteuerung für macOS. Ein Klick öffnet die Ansicht mit Zeitleiste und Wiedergabesteuerung.
-
-## Wie ich arbeite
-
-Ich nutze Claude Code und Codex für Planung, Umsetzung und Prüfung. Vor einer Änderung beschreibe ich das erwartete Verhalten. Beim [Lerntimer](https://github.com/Kmds665/campus-performance-showcase/blob/main/timer.ts) sollen nach zwölf Minuten im Hintergrund noch 13 von 25 Minuten bleiben. Mit [automatisierten Tests](https://github.com/Kmds665/campus-performance-showcase/blob/main/timer.test.ts) lässt sich das auch bei verzögerten Browser-Updates überprüfen.
-
-Die öffentlichen Codeproben sind mit Codex entstanden. Der Quellcode von Campus Performance bleibt privat.
+- [Personal OS Dashboard](https://github.com/Kmds665/personal-os-dashboard) – Interaktive Offline-Demo für Tagesplanung, Aufgaben und verknüpfte Markdown-Notizen mit fiktiven Daten.
+- [Floating Island](https://github.com/Kmds665/floating-island) – SwiftUI-Vorschau für macOS auf Basis des Open-Source-Projekts Vorssaint Utils. Drei fiktive Titel simulieren die Musikwiedergabe.
