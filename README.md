@@ -1,23 +1,19 @@
 # Kevin Marinho da Silva
 
-Ich möchte Fachinformatiker für Anwendungsentwicklung werden. Mit meinem eigenen Projekt **Campus Performance** lerne ich, wie Benutzeroberfläche, Datenbank und Server in einer Webanwendung zusammenspielen.
+Ich entwickle Webanwendungen mit **TypeScript, React und Next.js**. Bei meinem eigenen Projekt Campus Performance habe ich mit KI-Unterstützung eine Lernplattform von der Idee bis zur Veröffentlichung umgesetzt. Für das Backend nutze ich **Supabase mit PostgreSQL, Auth, Row Level Security und Storage**.
 
 ## Campus Performance
 
-Vor der Klausur stehen die Termine im Kalender, die Übungen liegen im Downloadordner und die offenen Fragen verteilen sich auf Notizen. In Campus Performance können Studierende ihre Unterlagen nach Modulen ordnen, Lerneinheiten planen und mit Karteikarten üben.
+Studierende können Unterlagen nach Modulen ordnen, Lerneinheiten planen und den eigenen Fortschritt verfolgen. Eine technische Herausforderung dabei ist die Synchronisierung. Was passiert, wenn zwei Geräte denselben Lernplan bearbeiten? Eine Versionsprüfung in PostgreSQL schützt neuere Änderungen vor dem Überschreiben.
 
-[Projekt und technische Umsetzung](https://github.com/Kmds665/campus-performance-showcase#readme) · [Zur Anwendung](https://www.campus-performance.com/)
+[Projekt, Screenshots und Architektur](https://github.com/Kmds665/campus-performance-showcase#readme) · [Zur Anwendung](https://www.campus-performance.com/) · [Lernziele mit React und Supabase](https://github.com/Kmds665/campus-performance-showcase/blob/main/LERNZIELE.md)
 
-### Wie bleibt ein Lerntimer genau?
+## Vertrieb und Automatisierung
 
-Wer für 25 Minuten einen Timer startet und nach zwölf Minuten zum Tab zurückkehrt, erwartet noch 13 Minuten auf der Uhr. Die [TypeScript-Codeprobe](https://github.com/Kmds665/campus-performance-showcase/blob/main/timer.ts) zeigt, wie ein fester Endzeitpunkt das auch bei verspäteten Browser-Updates ermöglicht. Die [Tests](https://github.com/Kmds665/campus-performance-showcase/blob/main/timer.test.ts) zeigen auch, was beim Pausieren und Fortsetzen passiert.
+[Kontaktspur](https://github.com/Kmds665/kontaktspur) ist ein eigenständiges CRM-Demoprojekt. Es zeigt, wie aus einer Kundenanfrage ein Angebot mit Wiedervorlage wird und wie sich offene Verkaufschancen von gewonnenen Aufträgen unterscheiden lassen.
 
 ## Wie ich arbeite
 
-Für die Planung, Umsetzung und Überprüfung nutze ich Claude Code und Codex. Mir hilft es, das erwartete Verhalten vorab an einem konkreten Beispiel zu beschreiben. Die öffentlichen Codeproben sind mit Codex entstanden. Der Produktcode bleibt privat.
+Ich nutze Claude Code und Codex für Planung, Umsetzung und Prüfung. Vor einer Änderung beschreibe ich das erwartete Verhalten. Beim [Lerntimer](https://github.com/Kmds665/campus-performance-showcase/blob/main/timer.ts) sollen nach zwölf Minuten im Hintergrund noch 13 von 25 Minuten bleiben. Mit [automatisierten Tests](https://github.com/Kmds665/campus-performance-showcase/blob/main/timer.test.ts) lässt sich das auch bei verzögerten Browser-Updates überprüfen.
 
-| Bereich | Technologien |
-| --- | --- |
-| Oberfläche | Next.js, React, TypeScript, Tailwind CSS |
-| Daten und Schnittstellen | Supabase Auth, PostgreSQL, Node.js, Stripe |
-| Entwicklung | Git, GitHub, Claude Code, Codex |
+Die öffentlichen Codeproben sind mit Codex entstanden. Der Quellcode von Campus Performance bleibt privat.
