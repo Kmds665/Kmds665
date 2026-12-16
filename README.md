@@ -1,6 +1,6 @@
 # Kevin Marinho da Silva
 
-Ich entwickle mit KI-Unterstützung Webanwendungen in **TypeScript, React und Next.js**. Mein größtes Projekt ist [Campus Performance](https://www.campus-performance.com/), eine Lernplattform, die ich von der Idee bis zur Veröffentlichung umgesetzt habe.
+Für [Campus Performance](https://www.campus-performance.com/) habe ich die Produktidee entwickelt, die Funktionen festgelegt und die Oberfläche gestaltet. Von der ersten Idee bis zur Veröffentlichung habe ich die Umsetzung gesteuert. Den Großteil des Codes in **TypeScript, React und Next.js** haben Claude Code und Codex erzeugt.
 
 ## Campus Performance
 
@@ -20,6 +20,8 @@ Der Produktcode ist privat. Für das öffentliche Showcase hat Codex eigenständ
 - [Timer und Tests](https://github.com/Kmds665/campus-performance-showcase/blob/main/timer.test.ts) – Wie bleibt die Restzeit korrekt, wenn der Browser eine Aktualisierung verzögert?
 
 ## Weitere Projekte
+
+Bei beiden Demos haben KI-Werkzeuge die Programmierung übernommen.
 
 - [Personal OS Dashboard](https://github.com/Kmds665/personal-os-dashboard) – Interaktive Offline-Demo für Tagesplanung, Aufgaben und verknüpfte Markdown-Notizen mit fiktiven Daten.
 - [Floating Island](https://github.com/Kmds665/floating-island) – SwiftUI-Vorschau für macOS auf Basis des Open-Source-Projekts Vorssaint Utils. Drei fiktive Titel simulieren die Musikwiedergabe.
