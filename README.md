@@ -8,9 +8,10 @@ Studierende können Unterlagen nach Modulen ordnen, Lerneinheiten planen und den
 
 [Projekt, Screenshots und Architektur](https://github.com/Kmds665/campus-performance-showcase#readme) · [Zur Anwendung](https://www.campus-performance.com/) · [Lernziele mit React und Supabase](https://github.com/Kmds665/campus-performance-showcase/blob/main/LERNZIELE.md)
 
-## Vertrieb und Automatisierung
+## Weitere Projekte
 
-[Kontaktspur](https://github.com/Kmds665/kontaktspur) ist ein eigenständiges CRM-Demoprojekt. Es zeigt, wie aus einer Kundenanfrage ein Angebot mit Wiedervorlage wird und wie sich offene Verkaufschancen von gewonnenen Aufträgen unterscheiden lassen.
+- [Personal OS Dashboard](https://github.com/Kmds665/personal-os-dashboard) verbindet Tagesplanung, Aufgaben und verknüpfte Markdown-Notizen. Die öffentliche Demo verwendet fiktive Daten.
+- [Floating Island](https://github.com/Kmds665/floating-island) zeigt eine kompakte Musiksteuerung für macOS. Ein Klick öffnet die Ansicht mit Zeitleiste und Wiedergabesteuerung.
 
 ## Wie ich arbeite
 
