@@ -24,4 +24,4 @@ Der Produktcode ist privat. Für das öffentliche Showcase hat Codex eigenständ
 Bei beiden Demos haben KI-Werkzeuge die Programmierung übernommen.
 
 - [Personal OS Dashboard](https://github.com/Kmds665/personal-os-dashboard) – Interaktive Offline-Demo für Tagesplanung, Aufgaben und verknüpfte Markdown-Notizen mit fiktiven Daten.
-- [Floating Island](https://github.com/Kmds665/floating-island) – SwiftUI-Vorschau für macOS auf Basis des Open-Source-Projekts Vorssaint Utils. Drei fiktive Titel simulieren die Musikwiedergabe.
+- [Intel Mac Utilities](https://github.com/Kmds665/intel-mac-utilities-showcase#readme) – Eine konfigurierbare Floating Island für macOS Ventura auf Basis von Vorssaint Utils. Die [Offline-Demo (ZIP)](https://github.com/Kmds665/intel-mac-utilities-showcase/raw/refs/heads/main/Intel-Mac-Utilities-Demo.zip) zeigt, wie sich Zwischenablage, Kalender und Ton direkt am Bildschirmrand bedienen lassen.
